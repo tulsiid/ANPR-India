@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Generated results
+output/
+outputs/
+results/
+temp/
+tmp/
+
+# Large video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.webm
+
+# ML / Python cache
+.cache/
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+# ==============================
+# ANPR Dataset / Training Data
+# ==============================
+annotation/
+annotation_check/
+dataset/
+
+# ==============================
+# Generated ANPR Data
+# ==============================
+processed_plates/
+plate_crops/
+detector_crops/
+# ==============================
+# Generated / Test Images
+# ==============================
+*.jpg
+*.jpeg
+*.png
+
+# ==============================
+# Generated JSON Results
+# ==============================
+final_plates.json
